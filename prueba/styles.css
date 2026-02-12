@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: purple;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 400px;
+    text-align: center;
+}
+
+.header {
+    background-color: green;
+    padding: 30px 0;
+}
+
+.header h1 {
+    color: white;
+    font-size: 50px;
+    letter-spacing: 5px;
+    margin: 0;
+}
+
+.players {
+    display: flex;
+    background: white;
+}
+
+.card {
+    flex: 1;
+    padding: 20px 10px;
+    border-right: 5px black;
+}
+
+
+.year h2 {
+    color: black;
+    font-size: 60px;
+    margin: 0;
+}
+
+.champion {
+    background: black;
+    color: white;
+    padding: 30px 0 50px;
+}
+
+
+
+.footer {
+    background: green;
+    color: white;
+    display: flex;
+    padding: 15px 0;
+    font-weight: bold;
+}
